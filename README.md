@@ -14,7 +14,7 @@ Status as of November 2026. Code and data are on Zenodo; each paper's repository
 |---|---|---|---|
 | Under review | Guide RNA abundance is a state-dependent, noisy proxy for perturbation dose in single-cell CRISPR screens | PLOS Computational Biology | [crispr-guide-rna-dose](https://github.com/Sajid-CN/crispr-guide-rna-dose) |
 | Under review | Sensitivity of structural-variant novelty fractions to matching rules: Korean Pangenome Reference against the Human Pangenome Reference Consortium Release 2 | PeerJ | [pangenome-sv-novelty](https://github.com/Sajid-CN/pangenome-sv-novelty) |
-| Submitted | Internal inflation and external transport of analytical leakage in survival transcriptomics | Scientific Reports | [survival-leakage-transcriptomics](https://github.com/Sajid-CN/survival-leakage-transcriptomics) |
+| Under review | Internal inflation and external transport of analytical leakage in survival transcriptomics | Scientific Reports | [survival-leakage-transcriptomics](https://github.com/Sajid-CN/survival-leakage-transcriptomics) |
 | Submitted | Why do sites disagree? Attributing coefficient displacement to an availability mechanism from site-level regression summaries | Biometrical Journal | [sites-coefficient-displacement](https://github.com/Sajid-CN/sites-coefficient-displacement) |
 | Submitted | Published gut-microbiome species claims modestly exceed prevalence- and abundance-matched null taxa | Research Synthesis Methods | [microbiome-selection-audit](https://github.com/Sajid-CN/microbiome-selection-audit) |
 | Submitted | Deaths associated with delayed access to elexacaftor/tezacaftor/ivacaftor in Europe | Journal of Cystic Fibrosis | [cf-eti-delay-europe](https://github.com/Sajid-CN/cf-eti-delay-europe) |
