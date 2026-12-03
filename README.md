@@ -1,6 +1,6 @@
 # Sajid Nur Chowdhury
 
-MSc student in Statistics and research assistant, Department of Statistics, Mawlana Bhashani Science and Technology University (MBSTU), Bangladesh.
+MS student in Statistics and research assistant, Department of Statistics, Mawlana Bhashani Science and Technology University (MBSTU), Bangladesh.
 
 **Research focus:** survival analysis and statistical learning for cancer genomics, leakage-aware validation, and how analysis choices change statistical conclusions.
 
